@@ -13,6 +13,6 @@ This project was a deep dive into computer graphics and astrophysics. Instead of
 
 It's amazing how much physics you can simulate in a single fragment shader running at 60 FPS.
 
-Check out the code here: [Link to your GitHub Repo]
+Check out the code here: https://github.com/beepboopshru/Black-Hole-simulation
 
 #Python #OpenGL #GLSL #Physics #Simulation #BlackHole #CreativeCoding #GenerativeArt #Programming

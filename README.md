@@ -27,8 +27,8 @@ A real-time, physically-inspired simulation of a Schwarzschild black hole with a
 
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/yourusername/black-hole-simulation.git
-    cd black-hole-simulation
+    git clone https://github.com/beepboopshru/Black-Hole-simulation.git
+    cd Black-Hole-simulation
     ```
 
 2.  **Install dependencies**:
